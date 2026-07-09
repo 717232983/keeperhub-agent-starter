@@ -1,0 +1,12 @@
+server:
+  port: 8088
+
+spring:
+  application:
+    name: keeperhub-agent-starter
+
+app:
+  data-path: ../data/state.json
+  keeperhub:
+    api-base-url: ${KEEPERHUB_API_BASE_URL:https://app.keeperhub.com/api}
+    api-key: ${KEEPERHUB_API_KEY:}

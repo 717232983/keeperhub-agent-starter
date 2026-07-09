@@ -1,0 +1,47 @@
+# Final Submit Checklist
+
+Do not click the final DoraHacks submit button until every item below is done.
+
+## Repository
+
+- [ ] Public GitHub repository created
+- [ ] `.env`, API keys, wallet files, private keys, and `data/state.json` are not committed
+- [ ] README setup instructions checked
+- [ ] Backend tests pass
+- [ ] Frontend build passes
+- [ ] `.env.example` exists and real `.env` / API keys are ignored
+
+## KeeperHub Proof
+
+- [ ] KeeperHub account created
+- [ ] Organization API key created with `kh_` prefix
+- [ ] MCP server connected or REST key exported
+- [ ] Safe testnet workflow created
+- [ ] Workflow executed once
+- [ ] Execution id recorded
+- [ ] Transaction hash or explorer URL recorded
+
+## Demo Video
+
+- [ ] Shows dashboard overview
+- [ ] Shows MCP setup
+- [ ] Shows dry-run
+- [ ] Shows live KeeperHub execution or transaction proof
+- [ ] Shows submission pack
+- [ ] Uploaded as unlisted or public video
+
+## DoraHacks Fields
+
+- [ ] Project title: `KeeperHub Agent Starter + Execution Monitor`
+- [ ] GitHub URL
+- [ ] Demo video URL
+- [ ] Transaction proof URL
+- [ ] Bounty selected: `Best Onboarding UX Improvement`
+- [ ] Description copied from `docs/dorahacks-submission.md`
+- [ ] Manual account-owner steps reviewed from `docs/manual-handoff.md`
+
+## Manual User Actions
+
+- [ ] User reviews any KeeperHub wallet/signature prompts
+- [ ] User confirms any browser submission prompt
+- [ ] User clicks final DoraHacks submit button
