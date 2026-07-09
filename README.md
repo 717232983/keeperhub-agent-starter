@@ -115,6 +115,11 @@ The submitted onchain proof uses KeeperHub Direct Execution API for a zero-value
 - Transaction: `https://sepolia.etherscan.io/tx/0x4d265e7475c83adb30ccc46ea0949112750d4b6065ed6e8847ebefcf65aee059`
 - Details: `docs/keeperhub-proof.md`
 
+## Demo Video
+
+- GitHub viewer: `https://github.com/717232983/keeperhub-agent-starter/blob/main/docs/keeperhub-demo.mp4`
+- Direct MP4: `https://raw.githubusercontent.com/717232983/keeperhub-agent-starter/main/docs/keeperhub-demo.mp4`
+
 ## MCP Setup
 
 Claude Code:

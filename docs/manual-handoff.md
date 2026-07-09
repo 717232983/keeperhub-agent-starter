@@ -31,7 +31,7 @@ export KEEPERHUB_API_KEY=kh_your_organization_key
 
 ## DoraHacks
 
-1. Upload the demo video and copy its public or unlisted URL.
+1. Use the committed demo video URL: `https://github.com/717232983/keeperhub-agent-starter/blob/main/docs/keeperhub-demo.mp4`. If DoraHacks rejects GitHub-hosted video, upload `docs/keeperhub-demo.mp4` to an unlisted public video host and use that URL.
 2. Open `https://dorahacks.io/hackathon/agents-onchain/detail`.
 3. Fill GitHub URL, demo video URL, transaction proof URL, and the copy from `docs/dorahacks-submission.md`.
 4. Select `Best Onboarding UX Improvement` as the bounty target.

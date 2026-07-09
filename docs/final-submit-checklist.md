@@ -23,22 +23,22 @@ Do not click the final DoraHacks submit button until every item below is done.
 
 ## Demo Video
 
-- [ ] Shows dashboard overview
-- [ ] Shows MCP setup
-- [ ] Shows dry-run
-- [ ] Shows live KeeperHub execution or transaction proof
-- [ ] Shows submission pack
-- [ ] Uploaded as unlisted or public video
+- [x] Shows dashboard overview
+- [x] Shows MCP setup
+- [x] Shows dry-run
+- [x] Shows live KeeperHub execution or transaction proof
+- [x] Shows submission pack
+- [x] GitHub-hosted demo video URL prepared
 
 ## DoraHacks Fields
 
 - [ ] Project title: `KeeperHub Agent Starter + Execution Monitor`
-- [ ] GitHub URL
-- [ ] Demo video URL
-- [ ] Transaction proof URL
+- [x] GitHub URL
+- [x] Demo video URL
+- [x] Transaction proof URL
 - [ ] Bounty selected: `Best Onboarding UX Improvement`
-- [ ] Description copied from `docs/dorahacks-submission.md`
-- [ ] Manual account-owner steps reviewed from `docs/manual-handoff.md`
+- [x] Description copied from `docs/dorahacks-submission.md`
+- [x] Manual account-owner steps reviewed from `docs/manual-handoff.md`
 
 ## Manual User Actions
 
