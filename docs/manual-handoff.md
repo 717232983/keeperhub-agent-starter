@@ -24,10 +24,10 @@ A zero-to-first-transaction onboarding kit for AI agents using KeeperHub MCP.
 export KEEPERHUB_API_KEY=kh_your_organization_key
 ```
 
-4. Use the dashboard prompt or Claude Code MCP to create a safe Sepolia or testnet workflow.
-5. Copy the workflow id into the dashboard and run `Live Run`.
-6. Review any wallet/signature approval yourself.
-7. Copy the transaction explorer URL into the dashboard.
+4. Use the dashboard prompt or Claude Code MCP to create a safe Sepolia or testnet workflow, or use KeeperHub Direct Execution API for a minimal proof transaction.
+5. If using a workflow, copy the workflow id into the dashboard and run `Live Run`.
+6. If using Direct Execution, record the execution id and transaction explorer URL in the dashboard.
+7. Review any wallet/signature approval yourself.
 
 ## DoraHacks
 

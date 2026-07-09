@@ -14,6 +14,7 @@ This starter brings those steps into one focused workspace:
 - draft a safe testnet workflow prompt
 - run local dry-runs before credentials are available
 - execute a KeeperHub workflow through the REST API once a `kh_` organization API key is configured
+- capture a KeeperHub Direct Execution API proof when a lightweight testnet transaction is the safest path
 - record workflow id, execution id, transaction hash, and explorer URL
 - generate DoraHacks-ready submission text
 
@@ -24,6 +25,8 @@ This starter brings those steps into one focused workspace:
 - Workflow execution: `POST /api/workflows/{workflowId}/execute`
 - Execution wait receipt: `GET /api/workflows/executions/{executionId}/wait?timeoutMs=30000`
 - Execution logs: `GET /api/workflows/executions/{executionId}/logs`
+- Direct transfer proof: `POST /api/execute/transfer`
+- Direct execution status: `GET /api/execute/{executionId}/status`
 - API key type: organization-scoped `kh_` key
 
 References:
@@ -103,6 +106,14 @@ Live run path:
 6. Copy or verify the returned transaction explorer URL.
 
 If the transaction URL is not returned automatically, use `Add link` in the execution audit table and paste the explorer URL from KeeperHub logs.
+
+## KeeperHub Proof For This Submission
+
+The submitted onchain proof uses KeeperHub Direct Execution API for a zero-value Ethereum Sepolia self-transfer. This keeps the proof safe while still producing a public transaction hash.
+
+- Execution ID: `44yum4wea8ezdpxyre7m0`
+- Transaction: `https://sepolia.etherscan.io/tx/0x4d265e7475c83adb30ccc46ea0949112750d4b6065ed6e8847ebefcf65aee059`
+- Details: `docs/keeperhub-proof.md`
 
 ## MCP Setup
 

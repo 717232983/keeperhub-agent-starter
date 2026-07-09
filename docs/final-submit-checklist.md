@@ -16,8 +16,8 @@ Do not click the final DoraHacks submit button until every item below is done.
 - [ ] KeeperHub account created
 - [ ] Organization API key created with `kh_` prefix
 - [ ] MCP server connected or REST key exported
-- [ ] Safe testnet workflow created
-- [ ] Workflow executed once
+- [ ] Safe testnet workflow or Direct Execution proof created
+- [ ] KeeperHub execution completed once
 - [ ] Execution id recorded
 - [ ] Transaction hash or explorer URL recorded
 

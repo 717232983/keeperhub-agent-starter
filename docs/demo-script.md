@@ -40,7 +40,7 @@ Dry-run mode lets builders validate the local monitor and submission pack before
 
 Show the new audit row.
 
-## Scene 4: Live KeeperHub Execution
+## Scene 4: KeeperHub Onchain Proof
 
 Before recording this scene, export a real org API key and restart the backend:
 
@@ -48,21 +48,22 @@ Before recording this scene, export a real org API key and restart the backend:
 export KEEPERHUB_API_KEY=kh_your_key
 ```
 
-Create a safe testnet KeeperHub workflow by using the generated MCP prompt in Claude Code or KeeperHub dashboard.
+Create a safe testnet KeeperHub workflow by using the generated MCP prompt in Claude Code or KeeperHub dashboard, or show the included KeeperHub Direct Execution proof.
 
-Copy the workflow id into the dashboard, then click `Live Run`.
+For this submission, the proof is a sponsored zero-value Ethereum Sepolia self-transfer through KeeperHub Direct Execution API.
 
 Show:
 
-- workflow id
-- execution id
+- proof type: Direct Execution API
+- network: Ethereum Sepolia
+- execution id: `44yum4wea8ezdpxyre7m0`
 - status
-- transaction hash or explorer URL
+- transaction hash or explorer URL: `https://sepolia.etherscan.io/tx/0x4d265e7475c83adb30ccc46ea0949112750d4b6065ed6e8847ebefcf65aee059`
 
 Voiceover:
 
 ```text
-The live path calls KeeperHub's workflow execute endpoint, waits for the execution receipt, and captures the transaction proof for DoraHacks.
+The live proof uses KeeperHub's Direct Execution API to run a safe zero-value Sepolia transaction, then captures the execution id and explorer URL for DoraHacks.
 ```
 
 ## Scene 5: Submission Pack
