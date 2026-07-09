@@ -35,7 +35,7 @@ This project is submitted for the Best Onboarding UX Improvement bounty because 
 
 ## Links To Fill Before Submit
 
-- GitHub: `TODO`
+- GitHub: `https://github.com/717232983/keeperhub-agent-starter`
 - Demo video: `TODO`
 - KeeperHub transaction proof: `TODO`
 
