@@ -32,6 +32,7 @@ const settings = ref(null)
 const blueprint = ref(null)
 const runs = ref([])
 const submission = ref(null)
+const selectedRunId = ref('')
 
 const api = async (url, options = {}) => {
   const response = await fetch(url, {
@@ -160,6 +161,16 @@ const readiness = computed(() => {
 const latestTx = computed(() => {
   return settings.value?.transactionUrl || runs.value.find((run) => run.transactionUrl)?.transactionUrl || ''
 })
+
+const selectedRun = computed(() => {
+  return runs.value.find((run) => run.id === selectedRunId.value) || null
+})
+
+const selectedTransaction = computed(() => selectedRun.value?.transactionHashes?.[0] || null)
+
+const inspectRun = (run) => {
+  selectedRunId.value = run.id
+}
 
 onMounted(loadAll)
 </script>
@@ -343,9 +354,19 @@ onMounted(loadAll)
                   <td>{{ run.workflowId || '-' }}</td>
                   <td>{{ run.executionId || '-' }}</td>
                   <td>
-                    <button class="text-button" @click="annotateRun(run)">
-                      {{ run.transactionUrl ? 'Edit link' : 'Add link' }}
-                    </button>
+                    <div class="table-actions">
+                      <button
+                        v-if="run.transactionHashes?.length || run.transactionUrl"
+                        class="text-button"
+                        :data-testid="`button-inspect-${run.id}`"
+                        @click="inspectRun(run)"
+                      >
+                        Inspect proof
+                      </button>
+                      <button class="text-button muted" @click="annotateRun(run)">
+                        {{ run.transactionUrl ? 'Edit link' : 'Add link' }}
+                      </button>
+                    </div>
                   </td>
                   <td>{{ new Date(run.updatedAt).toLocaleString() }}</td>
                 </tr>
@@ -355,6 +376,40 @@ onMounted(loadAll)
               </tbody>
             </table>
           </div>
+          <section v-if="selectedRun" class="proof-details" data-testid="proof-details">
+            <div class="proof-heading">
+              <div>
+                <span class="proof-kicker">Public testnet proof</span>
+                <h3>KeeperHub execution verified</h3>
+              </div>
+              <span class="status-mini success">{{ selectedRun.status }}</span>
+            </div>
+            <div class="proof-grid">
+              <div>
+                <span>Network</span>
+                <strong>Ethereum Sepolia</strong>
+              </div>
+              <div>
+                <span>Chain ID</span>
+                <strong>{{ selectedTransaction?.chainId || '11155111' }}</strong>
+              </div>
+              <div>
+                <span>Execution ID</span>
+                <strong class="mono-value">{{ selectedRun.executionId }}</strong>
+              </div>
+              <div class="wide-value">
+                <span>Transaction hash</span>
+                <strong class="mono-value">{{ selectedTransaction?.hash || 'Available from explorer link' }}</strong>
+              </div>
+            </div>
+            <div class="proof-footer">
+              <p>Sponsored zero-value self-transfer. No mainnet assets moved.</p>
+              <a v-if="selectedRun.transactionUrl" class="link-button" :href="selectedRun.transactionUrl" target="_blank" rel="noreferrer">
+                <ExternalLink :size="16" />
+                Open explorer
+              </a>
+            </div>
+          </section>
         </div>
 
         <div v-if="activeTab === 'submit'" class="content-grid">

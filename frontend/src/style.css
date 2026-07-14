@@ -336,6 +336,17 @@ textarea:focus {
   padding: 0;
 }
 
+.text-button.muted {
+  color: #68766f;
+}
+
+.table-actions {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
 .button-row {
   flex-wrap: wrap;
   gap: 10px;
@@ -398,6 +409,82 @@ li + li {
   border: 1px solid #e2e7df;
   border-radius: 8px;
   overflow-x: auto;
+}
+
+.proof-details {
+  background: #f8faf6;
+  border: 1px solid #cad8ce;
+  border-radius: 8px;
+  margin-top: 14px;
+  padding: 16px;
+}
+
+.proof-heading,
+.proof-footer {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.proof-heading {
+  border-bottom: 1px solid #dfe7df;
+  gap: 16px;
+  padding-bottom: 12px;
+}
+
+.proof-kicker {
+  color: #1f8a70;
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.proof-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  padding: 14px 0;
+}
+
+.proof-grid > div {
+  background: #ffffff;
+  border: 1px solid #e0e7df;
+  border-radius: 8px;
+  min-width: 0;
+  padding: 11px;
+}
+
+.proof-grid .wide-value {
+  grid-column: 1 / -1;
+}
+
+.proof-grid span {
+  color: #607168;
+  display: block;
+  font-size: 11px;
+  margin-bottom: 6px;
+}
+
+.proof-grid strong {
+  color: #26332c;
+  display: block;
+  font-size: 14px;
+}
+
+.mono-value {
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  overflow-wrap: anywhere;
+}
+
+.proof-footer {
+  gap: 16px;
+}
+
+.proof-footer p {
+  color: #53635b;
+  font-size: 12px;
 }
 
 table {
